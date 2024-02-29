@@ -54,6 +54,7 @@
 - 👥 [Диаграмма классов](https://github.com/mr1veroun/Qt_prom/wiki/Диаграмма-классов)
 - 🧞 [Usecase](https://github.com/mr1veroun/Qt_prom/wiki/Usecase)
 - ⚒  [Техническая документация](https://github.com/mr1veroun/Qt_prom/wiki/Техническая-документация)
+- 🌐 [Отчёт](https://github.com/mr1veroun/Qt_prom/wiki/Отчёт)
 - 🐳 [Докер](https://github.com/mr1veroun/Qt_prom/wiki/Докер)
 - ✅ [Стратегия тестирования](https://github.com/mr1veroun/Qt_prom/wiki/Стратегия-тестирования)
 
