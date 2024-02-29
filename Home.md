@@ -1,1 +1,103 @@
-Project
+
+<!--Красивая палочка-->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<!--Заголовок-->
+
+<ul align="center">
+<h1 style="display: inline-block">Проект на тему "Внедрение сообщения в картинку"
+</h1>
+</ul>
+
+
+
+<!--- Змейка -->
+<div align="center">
+  <a href="https://github.com/mr1veroun/Qt_prom">
+    <img src="https://github.com/1999AZZAR/1999AZZAR/blob/readme/resources/img/grid-snake.svg" alt="snake">
+  </a>
+</div>
+
+
+<!--Заголовок-->
+<div id="user-content-toc">
+  <ul align="center">
+    <h2 style="display: inline-block">О проекте ℹ️</h2>
+  </ul>
+</div>
+
+
+<!--Текст-->
+Приложение с функцией внедрения сообщения в картинку
+ПО предназначено для изменения различных изображений. 
+
+Возможности приложения:
+
+- 🔭 Регистрация 
+
+- ☁️ Авторизация
+
+- 📝 Редактирование картинки
+
+- 📫 История запросов
+
+- 🏠 Выход из системы
+
+<!-- Навигация -->
+<div id="user-content-toc">
+  <ul align="center">
+    <h2 style="display: inline-block">Навигация🗺️</h2>
+  </ul>
+</div>
+
+- 📋 [Структура репозитория](https://github.com/mr1veroun/Qt_prom/wiki/Структура-репозитория)
+- 👥 [Диаграмма классов](https://github.com/mr1veroun/Qt_prom/wiki/Диаграмма-классов)
+- 🧞 [Usecase](https://github.com/mr1veroun/Qt_prom/wiki/Usecase)
+- ⚒  [Техническая документация](https://github.com/mr1veroun/Qt_prom/wiki/Техническая-документация)
+- 🐳 [Докер](https://github.com/mr1veroun/Qt_prom/wiki/Докер)
+- ✅ [Стратегия тестирования](https://github.com/mr1veroun/Qt_prom/wiki/Стратегия-тестирования)
+
+
+
+
+
+<!--Заголовок-->
+<div id="user-content-toc">
+  <ul align="center">
+    <h2 style="display: inline-block">Технологии которые использовались👨🏻‍💻</h2>
+  </ul>
+</div>
+<!--Картинки-->
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,cpp,discord,docker,github,html,qt,linux,windows,sqlite,vscode&perline=14" />
+  </a>
+</p>
+
+
+<!-- Команда -->
+<!--h2 without bottom border-->
+<div id="user-content-toc">
+  <ul align="center">
+    <h2 style="display: inline-block">Команда🤝</h2>
+  </ul>
+</div>
+
+<!--Контакты-->
+<p align="center"> Давыдов Денис  ―  
+<a href="https://github.com/Lider9749" target="blank"><img align="center" src="https://skillicons.dev/icons?i=github&perline=14" alt="linkedin" height="50" width="50" /></a>
+<p align="center">    Увайсов Магомед ―
+<a href="https://github.com/SlaverChief" target="blank"><img align="center" src="https://skillicons.dev/icons?i=github&perline=14" alt="linkedin" height="50" width="50" /></a>
+<p align="center">    Шестаков Владислав ―
+<a href="https://github.com/mr1veroun" target="blank"><img align="center" src="https://skillicons.dev/icons?i=github&perline=14" alt="linkedin" height="50" width="50" /></a>
+</p>
+
+
+
+<!--красивая палочка-->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+----------------------------------------------------------------------
+Автор: [Давыдов Денис](https://github.com/Lider9749)
+
+Последнее изменение: 29/2/2024
