@@ -70,7 +70,7 @@
 </div>
 <!--Картинки-->
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="">
     <img src="https://skillicons.dev/icons?i=git,cpp,discord,docker,github,html,qt,linux,windows,sqlite,vscode&perline=14" />
   </a>
 </p>
