@@ -5,6 +5,7 @@
   </ul>
 </div>
 
+- 👑  [Главная](https://github.com/mr1veroun/Qt_prom/wiki)
 - 📋 [Структура репозитория](https://github.com/mr1veroun/Qt_prom/wiki/Структура-репозитория)
 - 👥 [Диаграмма классов](https://github.com/mr1veroun/Qt_prom/wiki/Диаграмма-классов)
 - 🧞 [Usecase](https://github.com/mr1veroun/Qt_prom/wiki/Usecase)
