@@ -14,7 +14,7 @@
 <!--- Змейка -->
 <div align="center">
   <a href="https://github.com/mr1veroun/Qt_prom">
-    <img src="https://github.com/mr1veroun/Qt_prom/blob/master/patrick-bateman-patrick-bateman-in-antarctica.gif?raw=true" alt="snake">
+    <img src="" alt="snake">
   </a>
 </div>
 
