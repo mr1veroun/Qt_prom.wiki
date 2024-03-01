@@ -1,3 +1,10 @@
+<!-- Навигация -->
+<div id="user-content-toc">
+  <ul align="center">
+    <h2 style="display: inline-block">Навигация🗺️</h2>
+  </ul>
+</div>
+
 - 📋 [Структура репозитория](https://github.com/mr1veroun/Qt_prom/wiki/Структура-репозитория)
 - 👥 [Диаграмма классов](https://github.com/mr1veroun/Qt_prom/wiki/Диаграмма-классов)
 - 🧞 [Usecase](https://github.com/mr1veroun/Qt_prom/wiki/Usecase)
