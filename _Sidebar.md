@@ -23,14 +23,14 @@
 </div>
 
 <!--Контакты-->
+<p align=center>
+₿<a href="https://github.com/mr1veroun/Qt_prom/wiki/Давыдов-Денис"> Давыдов Денис </a> ₿
 
-<a href="https://github.com/mr1veroun/Qt_prom/wiki/Давыдов-Денис"> Давыдов Денис </a> ₿
+<p align=center>
+👳🏻<a href="https://github.com/mr1veroun/Qt_prom/wiki/Увайсов-Магомед"> Увайсов Магомед  </a> 👳🏻
 
- 
-<a href="https://github.com/mr1veroun/Qt_prom/wiki/Увайсов-Магомед"> Увайсов Магомед  </a> 👳🏻
-
- 
-<a href="https://github.com/mr1veroun/Qt_prom/wiki/Шестаков-Владислав"> Шестаков Владислав </a> ⚓
+<p align=center>
+⚓<a href="https://github.com/mr1veroun/Qt_prom/wiki/Шестаков-Владислав"> Шестаков Владислав </a> ⚓
 
 </p>
 
