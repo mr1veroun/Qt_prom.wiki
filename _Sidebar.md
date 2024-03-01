@@ -23,15 +23,15 @@
 </div>
 
 <!--Контакты-->
-<p align="center">
+
 <a href="https://github.com/mr1veroun/Qt_prom/wiki/Давыдов-Денис"> Давыдов Денис </a> ―
 <a href="https://github.com/Lider9749" target="blank"><img align="center" src="https://skillicons.dev/icons?i=github&perline=14" alt="linkedin" height="50" width="50" /></a>
 
-<p align="center">    
+ 
 <a href="https://github.com/mr1veroun/Qt_prom/wiki/Увайсов-Магомед"> Увайсов Магомед </a> ―
 <a href="https://github.com/SlaverChief" target="blank"><img align="center" src="https://skillicons.dev/icons?i=github&perline=14" alt="linkedin" height="50" width="50" /></a>
 
-<p align="center">   
+ 
 <a href="https://github.com/mr1veroun/Qt_prom/wiki/Шестаков-Владислав"> Шестаков Владислав </a> ―
 <a href="https://github.com/mr1veroun" target="blank"><img align="center" src="https://skillicons.dev/icons?i=github&perline=14" alt="linkedin" height="50" width="50" /></a>
 </p>
