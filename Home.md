@@ -14,7 +14,7 @@
 <!--- Змейка -->
 <div align="center">
   <a href="https://github.com/mr1veroun/Qt_prom">
-    <img src="https://d2a4ytto1zukzr.cloudfront.net/i9rqri%2Fpreview%2F56303091%2Fmain_large.gif?response-content-disposition=inline%3Bfilename%3D%22main_large.gif%22%3B&response-content-type=image%2Fgif&Expires=1709297435&Signature=EZJYyg0PdAXlUvs1X5AvBkehQXMRXtLM7oUgMieouMolvJXE2jwzGVTIzH-Wnynsb7S8SVSR7F9MFXBGjsswQgWTXeUhmVTWEKMrsPeD4ksSeT6Sre1i~l9eD2B1SiSXRoy0JplgIo-6V7MtLvYP5CyDGFwJw80CtnWggeRlJk2mNtnwPddpGAQ79~rsVa30XcT149ZwuD3oLhfgpTmV7iVcMmfHWXhmMkDHdIcnjzumK2zV9QtzAWXE8x0Y-0pztaWWRUbQQTTdUghgLWzsfssiXWiBigPt9cLVS5HBSI7dj-TS76MZXpDoM0F2l1wZ0s8I~-yqEyeGN7VOjq8-JQ__&Key-Pair-Id=APKAJT5WQLLEOADKLHBQ" alt="snake">
+    <img src="https://github.com/mr1veroun/Qt_prom/blob/master/patrick-bateman-patrick-bateman-in-antarctica.gif?raw=true" alt="snake">
   </a>
 </div>
 
