@@ -14,7 +14,7 @@
 <!--- Змейка -->
 <div align="center">
   <a href="https://github.com/mr1veroun/Qt_prom">
-    <img src="https://github.com/1999AZZAR/1999AZZAR/blob/readme/resources/img/grid-snake.svg" alt="snake">
+    <img src="https://s4.ezgif.com/tmp/ezgif-4-07dc170d2a.gif" alt="snake">
   </a>
 </div>
 
